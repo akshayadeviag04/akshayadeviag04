@@ -1,4 +1,4 @@
-# Hello humans !! I'm Akshaya devi!👋🏻 
+# Hello !! I'm Akshaya devi!👋🏻 
 
 ### MSc Data Science Student | Machine Learning | Deep Learning | Data Analytics
 
